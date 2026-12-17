@@ -1,0 +1,612 @@
+trip_id,pickup_zone,drop_zone,start_time,distance_km,fare,rating,cancelled
+T0001,Adyar,Sholinganallur,2026-11-02 00:08,12.6,214.1,5,No
+T0002,T Nagar,Sholinganallur,2026-11-02 03:22,4.5,115.61,4,No
+T0003,T Nagar,T Nagar,2026-11-02 03:59,10.5,186.69,4,No
+T0004,Guindy,Velachery,2026-11-02 05:46,7.4,138.17,4,No
+T0005,Guindy,Guindy,2026-11-02 05:53,6.6,151.51,4,No
+T0006,Tambaram,Anna Nagar,2026-11-02 06:33,5.4,113.89,5,No
+T0007,Tambaram,Adyar,2026-11-02 06:35,8.4,152.72,5,No
+T0008,Tambaram,T Nagar,2026-11-02 07:14,15.4,279.18,4,No
+T0009,Adyar,Tambaram,2026-11-02 07:16,4.9,104.95,4,No
+T0010,Anna Nagar,Sholinganallur,2026-11-02 07:23,16.1,259.26,,No
+T0011,Anna Nagar,T Nagar,2026-11-02 07:42,5.5,129.57,4,No
+T0012,T Nagar,Guindy,2026-11-02 08:00,17.2,296.26,4,No
+T0013,T Nagar,T Nagar,2026-11-02 08:11,10.8,203.51,4,No
+T0014,Tambaram,Tambaram,2026-11-02 08:22,10.4,200.48,3,No
+T0015,Adyar,Adyar,2026-11-02 08:59,4.9,114.01,1,No
+T0016,Anna Nagar,Velachery,2026-11-02 09:08,11.2,208.09,,No
+T0017,Velachery,Anna Nagar,2026-11-02 09:15,6.3,144.78,,No
+T0018,Anna Nagar,Adyar,2026-11-02 09:24,15.8,297.94,5,No
+T0019,Velachery,Adyar,2026-11-02 09:24,2.8,86.72,3,No
+T0020,Guindy,Anna Nagar,2026-11-02 09:34,4.2,105.48,5,No
+T0021,T Nagar,T Nagar,2026-11-02 09:41,7.9,156.9,5,No
+T0022,Adyar,T Nagar,2026-11-02 09:50,13.1,227.03,2,No
+T0023,Sholinganallur,Sholinganallur,2026-11-02 10:08,12.2,228.78,4,No
+T0024,T Nagar,T Nagar,2026-11-02 10:13,13.0,219.91,5,No
+T0025,Velachery,T Nagar,2026-11-02 10:18,9.3,175.48,5,No
+T0026,T Nagar,Anna Nagar,2026-11-02 10:30,2.4,76.14,4,No
+T0027,Adyar,Guindy,2026-11-02 10:36,4.4,97.05,,No
+T0028,Sholinganallur,Tambaram,2026-11-02 12:25,10.0,206.75,1,No
+T0029,Guindy,Sholinganallur,2026-11-02 12:44,3.0,92.96,,No
+T0030,Sholinganallur,Adyar,2026-11-02 13:10,8.5,178.68,4,No
+T0031,Adyar,Sholinganallur,2026-11-02 13:40,3.0,93.03,4,No
+T0032,Tambaram,Velachery,2026-11-02 13:43,10.3,203.96,4,No
+T0033,T Nagar,T Nagar,2026-11-02 14:11,2.6,87.69,5,No
+T0034,T Nagar,Adyar,2026-11-02 14:28,10.9,196.94,4,No
+T0035,Tambaram,Tambaram,2026-11-02 15:00,7.3,156.65,3,No
+T0036,Anna Nagar,Sholinganallur,2026-11-02 15:33,13.3,0,,Yes
+T0037,T Nagar,Tambaram,2026-11-02 15:39,3.9,87.65,3,No
+T0038,Tambaram,Adyar,2026-11-02 15:53,15.5,274.23,4,No
+T0039,Anna Nagar,Sholinganallur,2026-11-02 16:43,14.9,248.35,5,No
+T0040,Guindy,Sholinganallur,2026-11-02 17:07,10.0,170.07,5,No
+T0041,Guindy,T Nagar,2026-11-02 17:24,5.0,109.16,4,No
+T0042,Sholinganallur,Anna Nagar,2026-11-02 17:32,16.7,250.31,5,No
+T0043,Adyar,T Nagar,2026-11-02 17:35,7.2,149.52,4,No
+T0044,Anna Nagar,Sholinganallur,2026-11-02 17:46,8.1,161.61,5,No
+T0045,Adyar,Anna Nagar,2026-11-02 17:50,17.9,287.39,4,No
+T0046,Anna Nagar,Velachery,2026-11-02 17:50,7.2,136.99,2,No
+T0047,T Nagar,Adyar,2026-11-02 18:05,8.9,155.57,3,No
+T0048,Sholinganallur,Sholinganallur,2026-11-02 18:06,16.5,274.84,4,No
+T0049,Sholinganallur,Guindy,2026-11-02 18:15,8.5,165.74,1,No
+T0050,Adyar,Anna Nagar,2026-11-02 18:18,6.2,126.43,,No
+T0051,Adyar,Adyar,2026-11-02 18:18,5.3,113.02,5,No
+T0052,Velachery,T Nagar,2026-11-02 18:24,11.3,208.74,4,No
+T0053,Guindy,Tambaram,2026-11-02 18:29,12.2,234.52,4,No
+T0054,Guindy,Adyar,2026-11-02 18:33,12.1,227.3,4,No
+T0055,Tambaram,T Nagar,2026-11-02 18:43,10.4,200.62,5,No
+T0056,Anna Nagar,Velachery,2026-11-02 18:52,3.1,91.03,4,No
+T0057,Sholinganallur,Adyar,2026-11-02 18:52,3.9,101.55,3,No
+T0058,T Nagar,Tambaram,2026-11-02 19:04,16.7,296.12,4,No
+T0059,Guindy,Velachery,2026-11-02 19:07,15.6,282.23,3,No
+T0060,T Nagar,T Nagar,2026-11-02 19:10,8.7,149.34,3,No
+T0061,Adyar,Tambaram,2026-11-02 19:15,17.2,313.71,1,No
+T0062,Guindy,Anna Nagar,2026-11-02 19:48,5.8,133.52,2,No
+T0063,Anna Nagar,T Nagar,2026-11-02 19:48,9.7,184.78,5,No
+T0064,Adyar,Guindy,2026-11-02 19:54,9.3,179.55,5,No
+T0065,Tambaram,Sholinganallur,2026-11-02 20:00,5.9,122.08,5,No
+T0066,Anna Nagar,T Nagar,2026-11-02 20:20,9.8,188.69,3,No
+T0067,Guindy,Velachery,2026-11-02 20:23,11.9,236.83,5,No
+T0068,Velachery,Velachery,2026-11-02 20:49,6.5,133.35,4,No
+T0069,Sholinganallur,Adyar,2026-11-02 20:57,10.1,170.06,4,No
+T0070,Sholinganallur,Sholinganallur,2026-11-02 20:58,2.7,86.9,4,No
+T0071,Adyar,Sholinganallur,2026-11-02 20:59,17.8,306.89,,No
+T0072,Adyar,T Nagar,2026-11-02 21:24,8.7,173.33,2,No
+T0073,Adyar,Guindy,2026-11-02 22:03,4.7,116.95,1,No
+T0074,Velachery,Sholinganallur,2026-11-02 22:13,12.0,191.42,4,No
+T0075,Adyar,Guindy,2026-11-02 22:34,10.1,188.39,4,No
+T0076,Anna Nagar,T Nagar,2026-11-02 22:36,8.3,178.27,,No
+T0077,Velachery,Sholinganallur,2026-11-02 22:44,16.5,300.44,3,No
+T0078,Adyar,T Nagar,2026-11-02 23:09,13.4,257.26,4,No
+T0079,T Nagar,Sholinganallur,2026-11-02 23:12,16.4,251.32,5,No
+T0080,Sholinganallur,Sholinganallur,2026-11-02 23:25,14.6,265.72,4,No
+T0081,Adyar,Tambaram,2026-11-02 23:27,5.2,105.69,4,No
+T0082,Velachery,Velachery,2026-11-02 23:38,2.3,81.05,,No
+T0083,Tambaram,Sholinganallur,2026-11-02 23:55,32.5,510,4,No
+T0084,Sholinganallur,Velachery,2026-11-02 23:59,14.1,237.78,5,No
+T0085,Tambaram,Anna Nagar,2026-11-03 00:42,3.4,91.41,5,No
+T0086,Adyar,Adyar,2026-11-03 04:24,12.8,245.15,5,No
+T0087,T Nagar,Tambaram,2026-11-03 04:30,16.7,247.8,4,No
+T0088,Anna Nagar,Guindy,2026-11-03 06:09,2.1,68.94,5,No
+T0089,T Nagar,Anna Nagar,2026-11-03 06:27,9.2,169.14,,No
+T0090,Velachery,Guindy,2026-11-03 06:36,2.1,70.1,5,No
+T0091,Sholinganallur,Sholinganallur,2026-11-03 07:47,11.4,213.06,5,No
+T0092,Guindy,Sholinganallur,2026-11-03 07:54,8.3,171.09,3,No
+T0093,Adyar,T Nagar,2026-11-03 08:18,17.6,266.03,4,No
+T0094,Velachery,Anna Nagar,2026-11-03 08:39,13.4,257.26,5,No
+T0095,Adyar,Velachery,2026-11-03 08:47,12.3,202.68,,No
+T0096,Tambaram,Sholinganallur,2026-11-03 08:52,8.4,178.78,4,No
+T0097,Adyar,T Nagar,2026-11-03 09:01,11.4,197.93,1,No
+T0098,Anna Nagar,Tambaram,2026-11-03 09:08,16.8,295.72,5,No
+T0099,T Nagar,Velachery,2026-11-03 09:15,13.9,254.95,4,No
+T0100,Velachery,Adyar,2026-11-03 09:26,10.2,208.72,4,No
+T0101,Sholinganallur,Adyar,2026-11-03 09:32,12.3,200.9,5,No
+T0102,Sholinganallur,Tambaram,2026-11-03 09:45,14.9,0,,Yes
+T0103,Guindy,T Nagar,2026-11-03 09:50,13.2,204.5,3,No
+T0104,Velachery,Adyar,2026-11-03 09:56,3.7,88.87,5,No
+T0105,T Nagar,Guindy,2026-11-03 10:10,10.6,194.54,,No
+T0106,Adyar,Guindy,2026-11-03 10:21,9.3,173.73,4,No
+T0107,Anna Nagar,Velachery,2026-11-03 10:23,4.9,0,,Yes
+T0108,Tambaram,T Nagar,2026-11-03 10:41,6.7,141.98,4,No
+T0109,Tambaram,Sholinganallur,2026-11-03 10:45,6.7,152.28,5,No
+T0110,Guindy,Guindy,2026-11-03 10:52,15.6,288.0,2,No
+T0111,Anna Nagar,Anna Nagar,2026-11-03 10:58,5.0,123.29,,No
+T0112,Adyar,Tambaram,2026-11-03 11:16,5.3,129.11,2,No
+T0113,Tambaram,Guindy,2026-11-03 12:21,13.5,233.51,3,No
+T0114,Tambaram,Velachery,2026-11-03 13:17,15.0,0,,Yes
+T0115,Velachery,T Nagar,2026-11-03 13:38,9.0,0,,Yes
+T0116,Velachery,Guindy,2026-11-03 13:51,15.5,251.78,2,No
+T0117,Anna Nagar,Adyar,2026-11-03 14:05,8.3,141.94,4,No
+T0118,T Nagar,Adyar,2026-11-03 14:20,15.3,265.51,4,No
+T0119,Velachery,Guindy,2026-11-03 14:22,5.5,110.65,5,No
+T0120,Anna Nagar,T Nagar,2026-11-03 14:24,16.6,297.94,3,No
+T0121,Anna Nagar,Sholinganallur,2026-11-03 15:05,14.1,222.73,5,No
+T0122,T Nagar,Adyar,2026-11-03 15:08,13.9,260.96,5,No
+T0123,Velachery,Guindy,2026-11-03 15:22,15.1,276.08,1,No
+T0124,Adyar,Anna Nagar,2026-11-03 15:33,10.9,183.98,4,No
+T0125,Velachery,Velachery,2026-11-03 15:35,4.6,118.98,4,No
+T0126,Adyar,Guindy,2026-11-03 16:35,8.6,169.97,4,No
+T0127,Tambaram,Tambaram,2026-11-03 16:51,4.8,97.17,,No
+T0128,T Nagar,Guindy,2026-11-03 17:00,5.6,134.47,5,No
+T0129,Adyar,Guindy,2026-11-03 17:01,4.8,0,,Yes
+T0130,Velachery,Velachery,2026-11-03 17:05,15.1,272.1,1,No
+T0131,Sholinganallur,Sholinganallur,2026-11-03 17:11,9.6,158.66,4,No
+T0132,Guindy,Anna Nagar,2026-11-03 17:17,12.0,191.13,5,No
+T0133,Velachery,Velachery,2026-11-03 17:20,8.6,148.22,2,No
+T0134,T Nagar,T Nagar,2026-11-03 17:29,12.1,217.98,5,No
+T0135,Velachery,Adyar,2026-11-03 17:31,8.6,146.81,3,No
+T0136,T Nagar,Tambaram,2026-11-03 17:49,15.8,249.81,5,No
+T0137,Tambaram,Velachery,2026-11-03 17:52,15.9,246.03,1,No
+T0138,Velachery,T Nagar,2026-11-03 17:59,7.4,149.76,2,No
+T0139,Adyar,Tambaram,2026-11-03 18:02,8.6,153.88,4,No
+T0140,T Nagar,Sholinganallur,2026-11-03 18:07,8.0,157.95,4,No
+T0141,Velachery,Anna Nagar,2026-11-03 18:10,3.4,87.59,4,No
+T0142,Guindy,Sholinganallur,2026-11-03 18:19,10.8,176.54,5,No
+T0143,Sholinganallur,Sholinganallur,2026-11-03 18:31,10.9,196.26,4,No
+T0144,Guindy,Anna Nagar,2026-11-03 18:31,3.5,98.09,4,No
+T0145,Adyar,Sholinganallur,2026-11-03 18:35,17.1,275.07,5,No
+T0146,Tambaram,Tambaram,2026-11-03 19:10,11.2,0,,Yes
+T0147,Adyar,Anna Nagar,2026-11-03 19:26,11.9,0,,Yes
+T0148,Anna Nagar,Guindy,2026-11-03 19:41,3.2,89.63,4,No
+T0149,Tambaram,Guindy,2026-11-03 19:45,15.1,245.07,4,No
+T0150,Adyar,Guindy,2026-11-03 19:51,8.5,0,,Yes
+T0151,Guindy,Anna Nagar,2026-11-03 19:52,14.3,246.85,5,No
+T0152,Adyar,Tambaram,2026-11-03 20:01,4.9,118.98,5,No
+T0153,Guindy,Velachery,2026-11-03 20:11,4.2,100.17,5,No
+T0154,T Nagar,Adyar,2026-11-03 20:24,6.4,128.46,3,No
+T0155,Guindy,Tambaram,2026-11-03 20:35,16.3,242.16,4,No
+T0156,Anna Nagar,Guindy,2026-11-03 20:36,3.0,87.48,4,No
+T0157,T Nagar,Anna Nagar,2026-11-03 21:19,17.5,284.43,5,No
+T0158,Anna Nagar,Adyar,2026-11-03 22:06,3.6,90.07,5,No
+T0159,T Nagar,Tambaram,2026-11-03 22:50,8.6,0,,Yes
+T0160,Anna Nagar,Sholinganallur,2026-11-03 23:09,3.2,78.46,5,No
+T0161,Sholinganallur,T Nagar,2026-11-03 23:09,10.6,199.44,5,No
+T0162,Adyar,Guindy,2026-11-03 23:15,11.1,213.75,,No
+T0163,Anna Nagar,Anna Nagar,2026-11-03 23:25,8.0,158.0,3,No
+T0164,Sholinganallur,T Nagar,2026-11-03 23:25,10.5,178.71,,No
+T0165,Anna Nagar,Adyar,2026-11-03 23:46,17.2,320.16,3,No
+T0166,Tambaram,Anna Nagar,2026-11-03 23:50,11.0,0,,Yes
+T0167,Guindy,Guindy,2026-11-04 00:42,8.0,148.49,5,No
+T0168,Sholinganallur,T Nagar,2026-11-04 01:03,17.5,0,,Yes
+T0169,Sholinganallur,Anna Nagar,2026-11-04 02:53,12.5,223.92,5,No
+T0170,T Nagar,Guindy,2026-11-04 03:04,2.9,83.79,3,No
+T0171,Tambaram,Sholinganallur,2026-11-04 04:03,10.9,179.42,4,No
+T0172,T Nagar,Sholinganallur,2026-11-04 04:30,16.0,244.37,5,No
+T0173,T Nagar,Adyar,2026-11-04 05:37,16.1,280.39,4,No
+T0174,Velachery,Adyar,2026-11-04 06:02,15.0,278.07,5,No
+T0175,Anna Nagar,Guindy,2026-11-04 06:15,6.5,135.56,5,No
+T0176,Guindy,Velachery,2026-11-04 06:42,3.5,90.72,1,No
+T0177,Adyar,Guindy,2026-11-04 06:58,17.1,273.44,4,No
+T0178,T Nagar,Tambaram,2026-11-04 07:28,13.6,216.04,4,No
+T0179,T Nagar,Anna Nagar,2026-11-04 07:46,11.3,196.08,3,No
+T0180,Guindy,Anna Nagar,2026-11-04 08:10,10.0,184.44,1,No
+T0181,T Nagar,Tambaram,2026-11-04 08:29,11.1,200.06,4,No
+T0182,Anna Nagar,Sholinganallur,2026-11-04 08:38,17.4,310.39,4,No
+T0183,Sholinganallur,Velachery,2026-11-04 08:46,7.3,143.81,4,No
+T0184,T Nagar,Anna Nagar,2026-11-04 08:50,5.2,0,,Yes
+T0185,Velachery,Adyar,2026-11-04 09:01,7.7,0,,Yes
+T0186,Anna Nagar,T Nagar,2026-11-04 09:04,17.5,302.21,5,No
+T0187,Anna Nagar,Sholinganallur,2026-11-04 09:12,9.3,153.38,4,No
+T0188,Tambaram,Velachery,2026-11-04 09:23,12.6,197.56,5,No
+T0189,Adyar,Anna Nagar,2026-11-04 09:44,5.9,121.65,4,No
+T0190,Sholinganallur,Adyar,2026-11-04 09:48,11.9,214.93,5,No
+T0191,Guindy,Adyar,2026-11-04 10:14,5.5,109.78,5,No
+T0192,Tambaram,Tambaram,2026-11-04 10:20,7.5,158.4,4,No
+T0193,Anna Nagar,Tambaram,2026-11-04 10:29,6.3,119.25,3,No
+T0194,T Nagar,Anna Nagar,2026-11-04 10:38,13.5,231.51,5,No
+T0195,Guindy,Adyar,2026-11-04 10:49,2.8,76.69,4,No
+T0196,Sholinganallur,T Nagar,2026-11-04 10:59,14.7,276.46,3,No
+T0197,Guindy,Tambaram,2026-11-04 11:03,12.8,251.57,,No
+T0198,Guindy,T Nagar,2026-11-04 11:13,9.3,190.61,5,No
+T0199,Guindy,Tambaram,2026-11-04 11:20,12.7,213.98,4,No
+T0200,Sholinganallur,Velachery,2026-11-04 11:34,7.7,149.72,5,No
+T0201,Sholinganallur,Anna Nagar,2026-11-04 11:49,7.4,157.57,2,No
+T0202,Guindy,Guindy,2026-11-04 11:49,4.2,106.93,4,No
+T0203,Adyar,Adyar,2026-11-04 12:29,15.8,0,,Yes
+T0204,Guindy,Sholinganallur,2026-11-04 12:32,3.9,89.64,,No
+T0205,Velachery,Guindy,2026-11-04 12:45,6.6,129.74,3,No
+T0206,Velachery,Anna Nagar,2026-11-04 13:36,4.1,93.23,4,No
+T0207,Anna Nagar,Tambaram,2026-11-04 13:55,16.8,306.94,2,No
+T0208,T Nagar,Guindy,2026-11-04 13:57,12.3,203.92,,No
+T0209,Adyar,Anna Nagar,2026-11-04 13:59,4.5,101.01,,No
+T0210,Guindy,Tambaram,2026-11-04 15:16,13.4,209.23,4,No
+T0211,T Nagar,Guindy,2026-11-04 15:38,8.8,168.88,3,No
+T0212,Sholinganallur,Guindy,2026-11-04 15:42,7.9,148.39,5,No
+T0213,Sholinganallur,Velachery,2026-11-04 15:47,12.9,206.41,5,No
+T0214,Anna Nagar,Sholinganallur,2026-11-04 16:04,8.2,160.6,5,No
+T0215,Velachery,Tambaram,2026-11-04 16:06,16.9,280.36,4,No
+T0216,Guindy,T Nagar,2026-11-04 16:14,17.1,305.33,5,No
+T0217,Guindy,Sholinganallur,2026-11-04 16:41,7.7,140.03,5,No
+T0218,Velachery,Velachery,2026-11-04 16:43,14.4,256.3,5,No
+T0219,Adyar,Anna Nagar,2026-11-04 17:05,10.0,204.37,5,No
+T0220,Sholinganallur,Velachery,2026-11-04 17:19,9.7,188.33,2,No
+T0221,T Nagar,Tambaram,2026-11-04 17:22,3.7,86.17,5,No
+T0222,Sholinganallur,Anna Nagar,2026-11-04 17:34,8.5,171.29,4,No
+T0223,Velachery,Tambaram,2026-11-04 17:36,8.5,154.61,5,No
+T0224,Anna Nagar,Guindy,2026-11-04 17:37,10.8,219.62,4,No
+T0225,T Nagar,Anna Nagar,2026-11-04 17:52,11.1,181.93,5,No
+T0226,Anna Nagar,Tambaram,2026-11-04 17:53,9.4,162.0,5,No
+T0227,Adyar,Tambaram,2026-11-04 17:58,17.3,304.42,,No
+T0228,Tambaram,Guindy,2026-11-04 18:07,14.3,0,,Yes
+T0229,Adyar,T Nagar,2026-11-04 18:10,3.2,97.26,5,No
+T0230,Tambaram,Velachery,2026-11-04 18:29,3.1,80.58,4,No
+T0231,Tambaram,Anna Nagar,2026-11-04 18:38,12.3,202.19,5,No
+T0232,T Nagar,T Nagar,2026-11-04 18:42,8.3,0,,Yes
+T0233,Sholinganallur,T Nagar,2026-11-04 18:46,14.3,224.39,5,No
+T0234,Guindy,Tambaram,2026-11-04 19:11,3.8,94.52,5,No
+T0235,Anna Nagar,Anna Nagar,2026-11-04 19:15,6.4,0,,Yes
+T0236,Sholinganallur,Guindy,2026-11-04 19:19,11.7,230.63,5,No
+T0237,Velachery,Sholinganallur,2026-11-04 19:21,6.5,146.72,4,No
+T0238,Adyar,Adyar,2026-11-04 19:21,14.9,228.42,3,No
+T0239,Anna Nagar,Velachery,2026-11-04 19:23,2.7,0,,Yes
+T0240,Guindy,Anna Nagar,2026-11-04 19:36,12.8,230.76,4,No
+T0241,Sholinganallur,Tambaram,2026-11-04 19:39,13.2,211.35,1,No
+T0242,Velachery,Guindy,2026-11-04 19:55,5.6,0,,Yes
+T0243,Adyar,Anna Nagar,2026-11-04 20:29,17.6,277.26,5,No
+T0244,T Nagar,Adyar,2026-11-04 20:36,2.7,71.6,5,No
+T0245,Anna Nagar,Tambaram,2026-11-04 20:44,10.5,205.81,4,No
+T0246,Adyar,Tambaram,2026-11-04 20:53,12.5,209.29,5,No
+T0247,Anna Nagar,Sholinganallur,2026-11-04 20:54,10.5,197.6,4,No
+T0248,Tambaram,Anna Nagar,2026-11-04 21:20,4.6,113.26,4,No
+T0249,Adyar,Velachery,2026-11-04 21:37,3.4,81.42,3,No
+T0250,Adyar,T Nagar,2026-11-04 21:41,6.1,119.19,5,No
+T0251,Velachery,Adyar,2026-11-04 22:33,16.3,258.18,4,No
+T0252,Adyar,Sholinganallur,2026-11-04 22:51,4.3,0,,Yes
+T0253,Guindy,Velachery,2026-11-04 22:57,9.1,187.99,5,No
+T0254,Velachery,Velachery,2026-11-04 23:40,7.2,149.82,5,No
+T0255,Anna Nagar,Velachery,2026-11-04 23:48,4.9,121.37,5,No
+T0256,Tambaram,Anna Nagar,2026-11-05 00:24,6.2,128.54,5,No
+T0257,Sholinganallur,T Nagar,2026-11-05 02:35,11.2,225.48,5,No
+T0258,Anna Nagar,Guindy,2026-11-05 03:05,5.5,106.08,5,No
+T0259,Anna Nagar,Anna Nagar,2026-11-05 04:15,16.7,255.55,4,No
+T0260,Sholinganallur,Anna Nagar,2026-11-05 06:53,3.4,95.15,3,No
+T0261,Guindy,T Nagar,2026-11-05 07:04,8.1,146.51,5,No
+T0262,Velachery,Tambaram,2026-11-05 07:14,12.4,236.38,,No
+T0263,Anna Nagar,Anna Nagar,2026-11-05 08:08,14.6,269.17,4,No
+T0264,Anna Nagar,Guindy,2026-11-05 08:19,5.9,132.26,2,No
+T0265,Velachery,Sholinganallur,2026-11-05 08:23,10.2,175.57,4,No
+T0266,Sholinganallur,Sholinganallur,2026-11-05 08:23,2.1,76.75,4,No
+T0267,Guindy,Anna Nagar,2026-11-05 08:33,8.6,151.58,5,No
+T0268,Adyar,Velachery,2026-11-05 08:35,10.9,188.11,5,No
+T0269,Velachery,Tambaram,2026-11-05 08:42,2.9,88.37,5,No
+T0270,Adyar,Sholinganallur,2026-11-05 08:44,5.3,120.24,5,No
+T0271,Sholinganallur,Adyar,2026-11-05 08:44,16.6,265.72,5,No
+T0272,Adyar,Tambaram,2026-11-05 08:52,8.1,163.11,4,No
+T0273,Sholinganallur,Adyar,2026-11-05 08:52,16.4,297.88,5,No
+T0274,Guindy,Guindy,2026-11-05 09:04,17.1,305.25,3,No
+T0275,Anna Nagar,Guindy,2026-11-05 09:15,7.0,140.38,4,No
+T0276,Guindy,Velachery,2026-11-05 09:29,11.1,192.29,4,No
+T0277,Adyar,Guindy,2026-11-05 09:50,17.2,0,,Yes
+T0278,Tambaram,T Nagar,2026-11-05 09:53,11.6,190.27,4,No
+T0279,Velachery,Adyar,2026-11-05 10:12,4.6,115.15,,No
+T0280,Velachery,Adyar,2026-11-05 10:29,8.4,154.15,4,No
+T0281,Guindy,Adyar,2026-11-05 10:30,3.6,81.48,5,No
+T0282,T Nagar,Guindy,2026-11-05 10:41,16.4,0,,Yes
+T0283,Velachery,Guindy,2026-11-05 10:47,12.8,242.35,3,No
+T0284,Velachery,Guindy,2026-11-05 10:50,3.2,81.55,4,No
+T0285,Guindy,Tambaram,2026-11-05 10:59,17.0,270.2,4,No
+T0286,T Nagar,Velachery,2026-11-05 11:15,10.0,185.77,5,No
+T0287,T Nagar,Sholinganallur,2026-11-05 11:15,3.3,89.93,4,No
+T0288,Adyar,Sholinganallur,2026-11-05 11:29,10.5,208.54,,No
+T0289,Sholinganallur,Velachery,2026-11-05 12:06,9.8,162.74,5,No
+T0290,Tambaram,T Nagar,2026-11-05 12:29,5.3,111.7,5,No
+T0291,Guindy,Guindy,2026-11-05 13:19,14.7,242.85,,No
+T0292,Adyar,Sholinganallur,2026-11-05 13:25,8.9,0,,Yes
+T0293,T Nagar,Adyar,2026-11-05 13:38,9.5,0,,Yes
+T0294,Anna Nagar,Velachery,2026-11-05 14:02,2.6,84.12,3,No
+T0295,Velachery,Anna Nagar,2026-11-05 14:05,11.0,185.3,,No
+T0296,Tambaram,Sholinganallur,2026-11-05 14:12,14.1,230.6,,No
+T0297,Velachery,Anna Nagar,2026-11-05 14:24,7.4,143.75,4,No
+T0298,Velachery,Tambaram,2026-11-05 14:36,12.1,0,,Yes
+T0299,Adyar,Velachery,2026-11-05 14:55,2.9,75.62,4,No
+T0300,Sholinganallur,Guindy,2026-11-05 15:28,16.7,286.49,4,No
+T0301,Tambaram,Tambaram,2026-11-05 16:24,5.0,119.52,2,No
+T0302,Tambaram,Tambaram,2026-11-05 16:35,6.0,136.52,1,No
+T0303,Tambaram,Sholinganallur,2026-11-05 16:49,5.9,134.11,5,No
+T0304,Anna Nagar,Tambaram,2026-11-05 16:51,3.4,87.87,1,No
+T0305,T Nagar,Velachery,2026-11-05 17:09,13.1,222.09,4,No
+T0306,Anna Nagar,Sholinganallur,2026-11-05 17:21,15.0,276.81,5,No
+T0307,Tambaram,Sholinganallur,2026-11-05 17:28,2.7,73.9,5,No
+T0308,Sholinganallur,Guindy,2026-11-05 17:51,4.7,114.43,5,No
+T0309,Adyar,Anna Nagar,2026-11-05 18:05,0,50,4,No
+T0310,Velachery,Adyar,2026-11-05 18:34,8.8,156.25,3,No
+T0311,Guindy,Sholinganallur,2026-11-05 18:45,3.5,81.83,4,No
+T0312,Anna Nagar,Guindy,2026-11-05 18:57,11.7,229.12,5,No
+T0313,Sholinganallur,Tambaram,2026-11-05 19:01,3.6,93.95,,No
+T0314,Sholinganallur,Adyar,2026-11-05 19:21,6.8,122.07,5,No
+T0315,Adyar,Anna Nagar,2026-11-05 19:21,7.9,153.0,2,No
+T0316,Sholinganallur,Adyar,2026-11-05 19:36,4.2,96.69,5,No
+T0317,Sholinganallur,Guindy,2026-11-05 19:36,10.1,176.4,3,No
+T0318,Velachery,Tambaram,2026-11-05 19:49,8.1,175.12,5,No
+T0319,Anna Nagar,Adyar,2026-11-05 20:04,14.0,231.92,4,No
+T0320,Sholinganallur,Tambaram,2026-11-05 20:09,3.2,81.94,4,No
+T0321,T Nagar,Adyar,2026-11-05 20:12,18.0,270.59,4,No
+T0322,Guindy,Velachery,2026-11-05 20:12,4.3,93.93,3,No
+T0323,Adyar,Velachery,2026-11-05 20:22,10.7,193.57,5,No
+T0324,T Nagar,Tambaram,2026-11-05 20:24,7.4,154.09,5,No
+T0325,T Nagar,Tambaram,2026-11-05 20:28,10.6,195.56,4,No
+T0326,Sholinganallur,Sholinganallur,2026-11-05 20:29,6.0,132.59,4,No
+T0327,Sholinganallur,Sholinganallur,2026-11-05 20:36,8.7,152.61,5,No
+T0328,Tambaram,T Nagar,2026-11-05 20:43,3.6,84.4,4,No
+T0329,Anna Nagar,Velachery,2026-11-05 20:47,7.4,135.28,3,No
+T0330,Velachery,T Nagar,2026-11-05 20:49,15.5,266.84,,No
+T0331,Velachery,T Nagar,2026-11-05 20:53,8.7,167.71,3,No
+T0332,Guindy,Adyar,2026-11-05 22:10,11.7,186.15,5,No
+T0333,T Nagar,Guindy,2026-11-05 22:13,11.3,0,,Yes
+T0334,Guindy,Adyar,2026-11-05 22:13,9.0,178.15,5,No
+T0335,Sholinganallur,Adyar,2026-11-05 22:17,2.5,75.81,5,No
+T0336,Adyar,Adyar,2026-11-05 22:19,3.3,396.0,5,No
+T0337,Tambaram,Guindy,2026-11-05 22:21,7.9,143.47,4,No
+T0338,Sholinganallur,Guindy,2026-11-05 23:05,11.3,209.95,4,No
+T0339,T Nagar,Tambaram,2026-11-05 23:18,13.8,266.3,4,No
+T0340,Adyar,Velachery,2026-11-05 23:34,9.6,0,,Yes
+T0341,T Nagar,Adyar,2026-11-05 23:46,9.7,176.21,3,No
+T0342,Velachery,Anna Nagar,2026-11-06 00:04,5.4,110.2,5,No
+T0343,Anna Nagar,Sholinganallur,2026-11-06 00:46,11.9,216.19,2,No
+T0344,Sholinganallur,T Nagar,2026-11-06 02:12,16.0,241.4,,No
+T0345,Velachery,Sholinganallur,2026-11-06 02:25,11.5,185.12,5,No
+T0346,Guindy,Velachery,2026-11-06 03:38,12.8,210.69,,No
+T0347,Guindy,Guindy,2026-11-06 06:03,4.5,93.98,4,No
+T0348,Adyar,Anna Nagar,2026-11-06 06:16,5.5,133.05,4,No
+T0349,Guindy,Tambaram,2026-11-06 06:24,8.2,147.15,4,No
+T0350,Tambaram,Adyar,2026-11-06 06:40,13.0,212.43,5,No
+T0351,Anna Nagar,Sholinganallur,2026-11-06 07:04,9.6,179.34,4,No
+T0352,Sholinganallur,Velachery,2026-11-06 07:30,12.2,236.49,3,No
+T0353,Anna Nagar,Sholinganallur,2026-11-06 08:10,6.1,130.85,3,No
+T0354,T Nagar,Sholinganallur,2026-11-06 08:18,4.2,100.06,,No
+T0355,Tambaram,Velachery,2026-11-06 08:25,6.7,0,,Yes
+T0356,Guindy,Anna Nagar,2026-11-06 08:26,12.6,235.23,4,No
+T0357,Sholinganallur,Guindy,2026-11-06 08:48,9.2,158.97,3,No
+T0358,Guindy,Guindy,2026-11-06 08:52,4.1,102.28,4,No
+T0359,Tambaram,Adyar,2026-11-06 09:02,13.7,265.01,4,No
+T0360,Guindy,Guindy,2026-11-06 09:04,6.3,137.33,3,No
+T0361,Adyar,Guindy,2026-11-06 09:07,14.8,276.62,4,No
+T0362,Velachery,Adyar,2026-11-06 09:13,15.9,299.17,,No
+T0363,Sholinganallur,Tambaram,2026-11-06 09:14,2.1,63.48,,No
+T0364,Guindy,Tambaram,2026-11-06 09:16,4.1,89.34,4,No
+T0365,T Nagar,Guindy,2026-11-06 09:20,15.5,246.02,,No
+T0366,Tambaram,Sholinganallur,2026-11-06 09:30,9.0,151.53,4,No
+T0367,Tambaram,Anna Nagar,2026-11-06 09:46,3.0,90.59,5,No
+T0368,Sholinganallur,Adyar,2026-11-06 09:49,10.8,189.29,5,No
+T0369,Anna Nagar,T Nagar,2026-11-06 09:55,14.4,277.45,5,No
+T0370,Tambaram,Anna Nagar,2026-11-06 09:57,18.0,319.39,3,No
+T0371,T Nagar,Tambaram,2026-11-06 10:00,14.4,261.75,5,No
+T0372,Anna Nagar,Anna Nagar,2026-11-06 10:34,0,50,5,No
+T0373,Anna Nagar,Anna Nagar,2026-11-06 10:48,6.5,131.95,5,No
+T0374,Adyar,T Nagar,2026-11-06 10:54,4.0,98.57,4,No
+T0375,Adyar,Sholinganallur,2026-11-06 10:55,13.0,254.0,4,No
+T0376,Adyar,Tambaram,2026-11-06 11:25,11.4,221.83,5,No
+T0377,T Nagar,Adyar,2026-11-06 11:32,16.8,276.46,,No
+T0378,Guindy,Adyar,2026-11-06 11:35,17.2,305.25,4,No
+T0379,Adyar,Velachery,2026-11-06 11:38,4.2,93.51,5,No
+T0380,Anna Nagar,Adyar,2026-11-06 11:58,9.1,192.09,5,No
+T0381,T Nagar,Tambaram,2026-11-06 11:58,5.5,0,,Yes
+T0382,Anna Nagar,Guindy,2026-11-06 12:17,5.4,114.02,5,No
+T0383,Tambaram,Anna Nagar,2026-11-06 13:02,6.7,131.13,2,No
+T0384,T Nagar,Adyar,2026-11-06 13:11,6.4,136.36,1,No
+T0385,Sholinganallur,Adyar,2026-11-06 13:12,14.9,269.18,5,No
+T0386,Anna Nagar,Sholinganallur,2026-11-06 13:44,16.7,304.22,4,No
+T0387,Tambaram,Adyar,2026-11-06 13:55,9.6,171.97,4,No
+T0388,Anna Nagar,T Nagar,2026-11-06 13:57,17.4,301.95,5,No
+T0389,Velachery,Adyar,2026-11-06 14:05,11.6,219.33,1,No
+T0390,Anna Nagar,T Nagar,2026-11-06 14:36,6.8,134.13,5,No
+T0391,Adyar,Tambaram,2026-11-06 14:36,12.9,219.48,1,No
+T0392,Anna Nagar,Tambaram,2026-11-06 14:40,2.2,72.57,5,No
+T0393,Guindy,T Nagar,2026-11-06 15:43,8.1,149.61,2,No
+T0394,Adyar,Guindy,2026-11-06 15:44,11.9,223.47,5,No
+T0395,Sholinganallur,Anna Nagar,2026-11-06 15:44,15.3,234.69,5,No
+T0396,Velachery,Adyar,2026-11-06 15:52,7.7,135.94,4,No
+T0397,Sholinganallur,Velachery,2026-11-06 16:38,5.1,105.65,5,No
+T0398,Adyar,Sholinganallur,2026-11-06 16:42,4.0,102.37,5,No
+T0399,Tambaram,Anna Nagar,2026-11-06 16:50,13.8,0,,Yes
+T0400,Sholinganallur,T Nagar,2026-11-06 16:51,6.1,0,,Yes
+T0401,T Nagar,Sholinganallur,2026-11-06 17:38,3.1,372.0,5,No
+T0402,Guindy,T Nagar,2026-11-06 17:43,15.1,281.33,4,No
+T0403,Sholinganallur,Sholinganallur,2026-11-06 17:50,8.7,151.61,5,No
+T0404,Tambaram,Velachery,2026-11-06 18:02,5.5,106.9,5,No
+T0405,Anna Nagar,Anna Nagar,2026-11-06 18:18,14.5,270.21,4,No
+T0406,Adyar,Guindy,2026-11-06 18:20,13.4,236.83,5,No
+T0407,Velachery,Adyar,2026-11-06 18:35,17.0,283.76,5,No
+T0408,Adyar,Sholinganallur,2026-11-06 18:39,17.7,297.08,4,No
+T0409,Anna Nagar,Tambaram,2026-11-06 18:46,10.6,183.57,4,No
+T0410,Anna Nagar,Adyar,2026-11-06 18:47,10.2,189.55,5,No
+T0411,Velachery,Adyar,2026-11-06 18:48,10.2,172.71,5,No
+T0412,T Nagar,Guindy,2026-11-06 18:55,5.5,109.4,5,No
+T0413,Velachery,Velachery,2026-11-06 19:05,3.7,84.55,4,No
+T0414,Tambaram,T Nagar,2026-11-06 19:11,17.2,298.66,3,No
+T0415,Velachery,Adyar,2026-11-06 19:14,12.6,215.23,4,No
+T0416,Adyar,Sholinganallur,2026-11-06 19:15,4.4,92.05,5,No
+T0417,Sholinganallur,T Nagar,2026-11-06 19:29,9.0,160.54,5,No
+T0418,Anna Nagar,Guindy,2026-11-06 19:35,8.4,0,,Yes
+T0419,Velachery,Velachery,2026-11-06 19:43,8.9,155.52,4,No
+T0420,T Nagar,Tambaram,2026-11-06 19:45,13.9,230.01,5,No
+T0421,Velachery,Adyar,2026-11-06 19:47,12.0,217.97,5,No
+T0422,Guindy,Anna Nagar,2026-11-06 19:50,6.6,130.54,4,No
+T0423,Velachery,Adyar,2026-11-06 19:57,2.9,88.86,4,No
+T0424,T Nagar,Guindy,2026-11-06 19:58,11.8,198.63,4,No
+T0425,Sholinganallur,Tambaram,2026-11-06 20:23,11.2,179.37,4,No
+T0426,Guindy,Sholinganallur,2026-11-06 20:23,10.7,206.88,3,No
+T0427,Adyar,Adyar,2026-11-06 20:31,10.8,188.22,4,No
+T0428,T Nagar,Adyar,2026-11-06 20:41,12.8,197.73,3,No
+T0429,Adyar,Adyar,2026-11-06 20:47,12.4,219.52,5,No
+T0430,Sholinganallur,Tambaram,2026-11-06 20:51,7.7,160.44,4,No
+T0431,Adyar,T Nagar,2026-11-06 21:23,8.2,173.44,,No
+T0432,Adyar,T Nagar,2026-11-06 21:34,13.0,240.71,4,No
+T0433,Tambaram,Tambaram,2026-11-06 21:48,10.6,179.85,5,No
+T0434,Velachery,Guindy,2026-11-06 21:48,6.0,122.23,5,No
+T0435,Guindy,Sholinganallur,2026-11-06 22:04,9.6,162.18,4,No
+T0436,Velachery,Tambaram,2026-11-06 22:05,17.9,317.08,5,No
+T0437,Velachery,T Nagar,2026-11-06 22:14,5.0,80,,Yes
+T0438,Adyar,Velachery,2026-11-06 22:21,15.9,265.25,4,No
+T0439,T Nagar,Tambaram,2026-11-06 22:40,6.9,130.0,5,No
+T0440,Velachery,Anna Nagar,2026-11-06 23:20,15.5,271.99,4,No
+T0441,Guindy,T Nagar,2026-11-06 23:22,13.3,205.81,3,No
+T0442,Sholinganallur,T Nagar,2026-11-06 23:43,12.3,208.57,3,No
+T0443,Guindy,Sholinganallur,2026-11-06 23:53,15.4,267.98,5,No
+T0444,Velachery,Sholinganallur,2026-11-07 06:01,15.6,285.06,5,No
+T0445,Tambaram,Guindy,2026-11-07 06:10,8.4,178.75,2,No
+T0446,Velachery,Guindy,2026-11-07 06:16,14.6,222.9,4,No
+T0447,Velachery,Velachery,2026-11-07 06:41,2.6,0,,Yes
+T0448,Anna Nagar,Adyar,2026-11-07 07:20,9.8,163.38,5,No
+T0449,Sholinganallur,Tambaram,2026-11-07 07:20,4.1,492.0,3,No
+T0450,Sholinganallur,Anna Nagar,2026-11-07 07:47,6.4,140.5,5,No
+T0451,Anna Nagar,Velachery,2026-11-07 07:57,4.6,112.67,3,No
+T0452,Guindy,Guindy,2026-11-07 08:13,3.0,84.92,3,No
+T0453,Sholinganallur,Tambaram,2026-11-07 08:13,13.8,244.25,4,No
+T0454,Guindy,Anna Nagar,2026-11-07 08:13,11.0,197.8,5,No
+T0455,T Nagar,T Nagar,2026-11-07 08:13,15.0,264.37,4,No
+T0456,Velachery,Guindy,2026-11-07 08:16,10.9,208.01,3,No
+T0457,T Nagar,Guindy,2026-11-07 08:23,15.2,267.68,1,No
+T0458,T Nagar,Sholinganallur,2026-11-07 08:24,7.1,125.64,4,No
+T0459,Anna Nagar,T Nagar,2026-11-07 08:27,2.0,70.9,5,No
+T0460,T Nagar,Adyar,2026-11-07 08:38,9.6,159.66,5,No
+T0461,T Nagar,Velachery,2026-11-07 08:47,5.9,117.37,5,No
+T0462,Guindy,Guindy,2026-11-07 08:55,4.1,95.5,5,No
+T0463,Tambaram,T Nagar,2026-11-07 09:40,11.6,0,,Yes
+T0464,T Nagar,Tambaram,2026-11-07 09:40,4.0,90.49,,No
+T0465,Tambaram,Sholinganallur,2026-11-07 09:44,14.4,253.7,5,No
+T0466,Sholinganallur,Tambaram,2026-11-07 09:44,16.0,244.38,4,No
+T0467,Sholinganallur,Anna Nagar,2026-11-07 09:49,17.6,328.97,5,No
+T0468,Tambaram,Guindy,2026-11-07 09:58,11.3,209.99,5,No
+T0469,Tambaram,Adyar,2026-11-07 09:59,16.0,269.81,5,No
+T0470,Sholinganallur,Adyar,2026-11-07 10:00,16.3,276.99,,No
+T0471,Sholinganallur,Sholinganallur,2026-11-07 10:20,16.9,249.58,4,No
+T0472,T Nagar,Guindy,2026-11-07 10:32,6.4,0,,Yes
+T0473,Velachery,Tambaram,2026-11-07 10:37,2.5,85.27,4,No
+T0474,Anna Nagar,Tambaram,2026-11-07 10:49,11.9,193.91,5,No
+T0475,Guindy,Sholinganallur,2026-11-07 11:08,2.7,0,,Yes
+T0476,Anna Nagar,Adyar,2026-11-07 11:16,13.6,259.57,4,No
+T0477,Guindy,Velachery,2026-11-07 11:33,7.1,130.66,5,No
+T0478,Adyar,Tambaram,2026-11-07 11:49,11.9,222.77,3,No
+T0479,Sholinganallur,Anna Nagar,2026-11-07 12:00,4.7,98.38,1,No
+T0480,Tambaram,T Nagar,2026-11-07 12:17,4.5,101.37,2,No
+T0481,Sholinganallur,T Nagar,2026-11-07 12:54,5.8,137.1,5,No
+T0482,Tambaram,Velachery,2026-11-07 13:53,7.1,136.37,,No
+T0483,T Nagar,Sholinganallur,2026-11-07 14:00,10.5,169.08,4,No
+T0484,Anna Nagar,Adyar,2026-11-07 14:10,13.7,216.73,3,No
+T0485,Tambaram,Adyar,2026-11-07 14:22,18.0,284.37,2,No
+T0486,Adyar,Velachery,2026-11-07 14:22,2.6,73.19,3,No
+T0487,Velachery,Anna Nagar,2026-11-07 14:57,16.4,258.15,3,No
+T0488,Velachery,Tambaram,2026-11-07 15:49,13.8,232.1,5,No
+T0489,T Nagar,Adyar,2026-11-07 17:01,11.7,218.75,,No
+T0490,Guindy,Tambaram,2026-11-07 17:03,7.9,138.21,3,No
+T0491,Guindy,Tambaram,2026-11-07 17:19,8.7,166.67,5,No
+T0492,Sholinganallur,Anna Nagar,2026-11-07 17:28,16.4,259.35,,No
+T0493,Adyar,Adyar,2026-11-07 17:28,8.6,145.29,5,No
+T0494,Velachery,Adyar,2026-11-07 17:33,7.1,148.8,4,No
+T0495,Tambaram,Velachery,2026-11-07 17:34,13.8,212.05,4,No
+T0496,Adyar,Adyar,2026-11-07 17:38,12.2,202.62,4,No
+T0497,Adyar,Velachery,2026-11-07 17:49,11.3,184.99,4,No
+T0498,Tambaram,Guindy,2026-11-07 17:50,4.3,0,,Yes
+T0499,Adyar,Sholinganallur,2026-11-07 17:53,6.5,147.09,5,No
+T0500,T Nagar,Sholinganallur,2026-11-07 18:09,5.0,100.61,2,No
+T0501,Adyar,Velachery,2026-11-07 18:25,2.5,71.2,4,No
+T0502,Guindy,Velachery,2026-11-07 18:32,7.8,141.0,5,No
+T0503,Guindy,Anna Nagar,2026-11-07 18:56,8.6,0,,Yes
+T0504,Adyar,Anna Nagar,2026-11-07 18:57,14.0,218.69,3,No
+T0505,Anna Nagar,Velachery,2026-11-07 19:29,3.0,84.05,5,No
+T0506,Velachery,Adyar,2026-11-07 19:47,4.8,0,,Yes
+T0507,Adyar,Anna Nagar,2026-11-07 19:49,11.3,180.92,4,No
+T0508,Sholinganallur,Sholinganallur,2026-11-07 19:53,10.5,188.05,,No
+T0509,Guindy,Tambaram,2026-11-07 19:55,12.5,228.08,,No
+T0510,Anna Nagar,Velachery,2026-11-07 19:55,0,50,5,No
+T0511,Guindy,Anna Nagar,2026-11-07 20:05,5.5,119.09,3,No
+T0512,Tambaram,Tambaram,2026-11-07 20:08,9.4,171.46,5,No
+T0513,Adyar,T Nagar,2026-11-07 20:21,8.1,168.38,2,No
+T0514,Adyar,Velachery,2026-11-07 20:28,6.1,132.85,4,No
+T0515,T Nagar,T Nagar,2026-11-07 20:28,4.7,95.99,2,No
+T0516,Tambaram,Sholinganallur,2026-11-07 20:29,8.6,158.87,5,No
+T0517,Guindy,Velachery,2026-11-07 20:31,16.9,297.72,4,No
+T0518,T Nagar,Sholinganallur,2026-11-07 20:32,9.8,196.96,4,No
+T0519,Guindy,Sholinganallur,2026-11-07 20:37,4.0,97.38,4,No
+T0520,Guindy,Anna Nagar,2026-11-07 20:42,7.8,145.19,4,No
+T0521,Adyar,Adyar,2026-11-07 20:48,6.3,118.96,4,No
+T0522,T Nagar,Velachery,2026-11-07 20:48,13.3,203.88,,No
+T0523,Sholinganallur,Guindy,2026-11-07 20:48,6.0,112.6,5,No
+T0524,Sholinganallur,Velachery,2026-11-07 21:24,8.2,171.08,4,No
+T0525,Sholinganallur,Tambaram,2026-11-07 21:31,5.2,103.61,5,No
+T0526,Guindy,Sholinganallur,2026-11-07 21:36,12.3,208.13,4,No
+T0527,Velachery,Tambaram,2026-11-07 21:40,4.8,102.49,5,No
+T0528,Tambaram,Sholinganallur,2026-11-07 21:53,13.1,208.54,3,No
+T0529,Velachery,Anna Nagar,2026-11-07 21:57,10.7,179.33,1,No
+T0530,T Nagar,T Nagar,2026-11-07 22:15,6.7,151.4,5,No
+T0531,Velachery,Adyar,2026-11-07 22:20,12.7,225.97,4,No
+T0532,Adyar,T Nagar,2026-11-07 23:08,9.7,197.23,2,No
+T0533,Adyar,Anna Nagar,2026-11-07 23:30,8.2,175.55,5,No
+T0534,Anna Nagar,Sholinganallur,2026-11-07 23:54,14.9,272.88,,No
+T0535,Adyar,Velachery,2026-11-08 00:18,5.4,121.57,4,No
+T0536,T Nagar,Tambaram,2026-11-08 01:09,5.8,112.55,4,No
+T0537,Velachery,Adyar,2026-11-08 01:44,3.9,88.06,5,No
+T0538,Anna Nagar,Anna Nagar,2026-11-08 02:06,9.8,184.78,5,No
+T0539,Guindy,Sholinganallur,2026-11-08 04:06,12.0,188.05,3,No
+T0540,T Nagar,Velachery,2026-11-08 06:01,14.0,0,,Yes
+T0541,Anna Nagar,Velachery,2026-11-08 06:39,8.9,165.79,1,No
+T0542,Adyar,Adyar,2026-11-08 07:20,7.9,149.95,5,No
+T0543,Sholinganallur,Sholinganallur,2026-11-08 07:51,12.6,245.41,3,No
+T0544,Tambaram,Anna Nagar,2026-11-08 07:58,3.3,88.2,,No
+T0545,Tambaram,Tambaram,2026-11-08 08:02,15.6,276.28,3,No
+T0546,Anna Nagar,Anna Nagar,2026-11-08 08:08,3.1,372.0,5,No
+T0547,Guindy,T Nagar,2026-11-08 08:28,16.5,273.54,3,No
+T0548,Velachery,Guindy,2026-11-08 08:46,11.7,222.97,3,No
+T0549,T Nagar,Anna Nagar,2026-11-08 08:46,13.4,241.16,5,No
+T0550,Sholinganallur,Anna Nagar,2026-11-08 08:59,3.7,444.0,3,No
+T0551,Velachery,Anna Nagar,2026-11-08 09:20,3.9,95.32,4,No
+T0552,Sholinganallur,Tambaram,2026-11-08 09:29,10.5,180.53,4,No
+T0553,Anna Nagar,Anna Nagar,2026-11-08 09:54,13.3,255.31,5,No
+T0554,T Nagar,Sholinganallur,2026-11-08 10:01,4.4,95.04,4,No
+T0555,Tambaram,Anna Nagar,2026-11-08 10:03,10.2,178.74,3,No
+T0556,Adyar,Adyar,2026-11-08 10:21,7.6,137.0,2,No
+T0557,T Nagar,Tambaram,2026-11-08 10:27,4.7,116.0,5,No
+T0558,Velachery,Anna Nagar,2026-11-08 10:46,17.3,264.4,4,No
+T0559,Anna Nagar,Velachery,2026-11-08 10:49,15.2,244.96,4,No
+T0560,Sholinganallur,Adyar,2026-11-08 11:07,16.9,317.9,5,No
+T0561,Sholinganallur,Tambaram,2026-11-08 11:34,9.5,192.1,5,No
+T0562,Guindy,Guindy,2026-11-08 12:18,11.6,209.9,5,No
+T0563,Velachery,Velachery,2026-11-08 12:37,7.8,168.21,4,No
+T0564,Sholinganallur,Anna Nagar,2026-11-08 12:44,8.4,163.02,2,No
+T0565,Anna Nagar,Adyar,2026-11-08 12:59,14.6,220.12,5,No
+T0566,Sholinganallur,T Nagar,2026-11-08 14:23,9.4,168.61,5,No
+T0567,Anna Nagar,Velachery,2026-11-08 14:58,11.1,189.07,,No
+T0568,Sholinganallur,Adyar,2026-11-08 15:03,11.5,0,,Yes
+T0569,Anna Nagar,Tambaram,2026-11-08 15:10,4.9,104.6,5,No
+T0570,Sholinganallur,T Nagar,2026-11-08 15:12,2.5,77.17,3,No
+T0571,Tambaram,Anna Nagar,2026-11-08 15:36,7.9,161.16,4,No
+T0572,Guindy,Anna Nagar,2026-11-08 15:40,17.9,262.96,5,No
+T0573,Guindy,Tambaram,2026-11-08 16:23,10.5,207.12,5,No
+T0574,Adyar,T Nagar,2026-11-08 16:23,7.2,135.95,4,No
+T0575,Tambaram,Sholinganallur,2026-11-08 16:29,3.4,81.38,5,No
+T0576,Anna Nagar,Sholinganallur,2026-11-08 16:40,16.6,262.06,3,No
+T0577,Tambaram,Tambaram,2026-11-08 16:55,8.5,149.24,5,No
+T0578,T Nagar,Anna Nagar,2026-11-08 17:03,7.7,152.84,4,No
+T0579,Tambaram,Sholinganallur,2026-11-08 17:05,14.5,239.01,4,No
+T0580,Guindy,T Nagar,2026-11-08 17:14,0,50,4,No
+T0581,Velachery,T Nagar,2026-11-08 17:22,14.9,235.73,4,No
+T0582,T Nagar,Sholinganallur,2026-11-08 17:33,2.7,0,,Yes
+T0583,Guindy,Sholinganallur,2026-11-08 17:34,13.5,223.28,4,No
+T0584,Guindy,Anna Nagar,2026-11-08 17:35,3.0,84.51,5,No
+T0585,T Nagar,Tambaram,2026-11-08 17:44,2.3,75.37,5,No
+T0586,Velachery,Anna Nagar,2026-11-08 18:31,14.6,224.41,4,No
+T0587,T Nagar,T Nagar,2026-11-08 18:38,5.2,119.83,5,No
+T0588,Anna Nagar,T Nagar,2026-11-08 18:44,11.5,185.4,2,No
+T0589,Guindy,Adyar,2026-11-08 18:47,14.4,274.2,3,No
+T0590,Anna Nagar,Adyar,2026-11-08 18:48,4.2,100.97,3,No
+T0591,Guindy,T Nagar,2026-11-08 18:49,3.3,98.84,2,No
+T0592,Adyar,Velachery,2026-11-08 18:52,13.3,215.74,3,No
+T0593,Velachery,Velachery,2026-11-08 19:29,8.6,152.16,4,No
+T0594,Guindy,Sholinganallur,2026-11-08 19:29,17.7,272.13,5,No
+T0595,Tambaram,Adyar,2026-11-08 19:40,9.9,0,,Yes
+T0596,T Nagar,Anna Nagar,2026-11-08 19:47,12.4,192.85,4,No
+T0597,Guindy,Tambaram,2026-11-08 20:07,14.0,253.66,3,No
+T0598,Velachery,T Nagar,2026-11-08 20:08,17.9,333.26,5,No
+T0599,Guindy,T Nagar,2026-11-08 20:09,15.1,262.25,3,No
+T0600,T Nagar,Sholinganallur,2026-11-08 20:22,6.6,141.93,5,No
+T0601,Anna Nagar,Velachery,2026-11-08 20:31,10.7,172.62,,No
+T0602,Tambaram,Velachery,2026-11-08 20:37,17.2,299.91,2,No
+T0603,T Nagar,Velachery,2026-11-08 20:41,17.6,280.72,3,No
+T0604,Sholinganallur,Anna Nagar,2026-11-08 20:41,8.0,157.83,3,No
+T0605,Guindy,T Nagar,2026-11-08 20:55,13.0,0,,Yes
+T0606,Anna Nagar,Sholinganallur,2026-11-08 21:17,8.4,146.89,4,No
+T0607,T Nagar,Sholinganallur,2026-11-08 21:24,8.0,161.95,5,No
+T0608,T Nagar,T Nagar,2026-11-08 22:14,12.2,215.87,2,No
+T0609,Anna Nagar,Tambaram,2026-11-08 22:24,6.1,113.63,5,No
+T0610,Tambaram,Adyar,2026-11-08 23:24,7.7,164.25,4,No
+T0611,Anna Nagar,Adyar,2026-11-08 23:49,15.0,271.1,5,No
