@@ -27,4 +27,4 @@ All figures are computed in pandas. AI writes text only and may be wrong. Review
 | 3 | Guindy 20:00 average daily requests | 1.71 | 12 / 7 = 1.71 | Yes |
 
 ## Live App Link
-_Add link._
+[_Add link._](https://ride-analyzer-7uwn39gq2z7gwedeqxzerj.streamlit.app/)
